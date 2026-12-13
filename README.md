@@ -4,7 +4,7 @@ This project investigates whether the names of downhill ski trails can predict t
 
 ## Research questions
 
-1. What model will have the most success in predicting trail difficulty from the name?
+1. What model will have the most success in classifyingf trail difficulty from the name?
 2. Does adding the ski resort name improve predictive performance on resorts not seen during training?
    
 
